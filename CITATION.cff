@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite the thesis below."
+title: "Data for: Fabrication and Evaluation of a Chlorella vulgaris Algae Patch Using Chitosan-TPP Hydrogel for Oxygen Generation Wound Healing Applications"
+type: dataset
+license: CC-BY-4.0
+repository: "https://github.com/COFFEELATTEE/algae-patch-thesis-data"
+date-released: 2026-12-01
+authors:
+  - family-names: Cua
+    given-names: Jeremy Dexter S.
+  - family-names: Beltran
+    given-names: Lance Raphael T.
+  - family-names: Chen
+    given-names: Calvin Jasper S.
+  - family-names: De Guzman
+    given-names: Christian Nathanael A.
+  - family-names: Gutierrez
+    given-names: Lexine Jiewell C.
+preferred-citation:
+  type: thesis
+  title: "Fabrication and Evaluation of a Chlorella vulgaris Algae Patch Using Chitosan-TPP Hydrogel for Oxygen Generation Wound Healing Applications"
+  thesis-type: "Undergraduate thesis (Thesis 2, THSMFE2)"
+  institution:
+    name: "De La Salle University, Gokongwei College of Engineering, Department of Biomedical, Manufacturing and Robotics Engineering"
+    city: Manila
+    country: PH
+  date-published: 2026-12-01
+  authors:
+    - family-names: Cua
+      given-names: Jeremy Dexter S.
+    - family-names: Beltran
+      given-names: Lance Raphael T.
+    - family-names: Chen
+      given-names: Calvin Jasper S.
+    - family-names: De Guzman
+      given-names: Christian Nathanael A.
+    - family-names: Gutierrez
+      given-names: Lexine Jiewell C.
