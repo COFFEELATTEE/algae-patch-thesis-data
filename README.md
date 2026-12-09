@@ -79,8 +79,5 @@ Each run tests one light colour temperature (3000, 4000 or 6500 K) and intensity
 ## Notes
 
 - File names were tidied for this archive: "_mol" was changed to "umol", and copy suffixes such as " (1)" and "_1" were removed. The contents are unchanged, apart from removing editor names and local file paths from the file properties.
-- The test label inside some workbooks differs from the replicate number in its file name: run049 (label R2), run056 (label R1) and run083 (label R2). Use the label in the **Runs** sheet as the authoritative one.
-
-## Licence
 
 [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). Please cite the thesis when reusing the data (see `CITATION.cff`).
