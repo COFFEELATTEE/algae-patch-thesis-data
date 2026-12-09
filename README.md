@@ -1,6 +1,6 @@
 # Algae patch thesis data
 
-Dissolved-oxygen (DO) run spreadsheets for the thesis appendix of
+Raw data for the thesis appendix (dissolved-oxygen runs and the cytotoxicity assay) of
 
 > **Fabrication and Evaluation of a *Chlorella vulgaris* Algae Patch Using Chitosan–TPP Hydrogel for Oxygen Generation Wound Healing Applications**
 > Cua, J. D. S.; Beltran, L. R. T.; Chen, C. J. S.; De Guzman, C. N. A.; Gutierrez, L. J. C.
@@ -14,6 +14,7 @@ The programs that produced and analysed these files are in the companion reposit
 
 - `data/` holds 41 Excel workbooks, one per run (23 to 28 November 2026), exported by the photobioreactor dashboard. These are the inputs to the GPR / Bayesian optimisation (`gpr/bo_optimizer.py` in the code repository).
 - `runs_summary.csv` has one row per run, copied from each workbook's **Runs** sheet.
+- `cytotoxicity/` holds the PrestoBlue cytotoxicity assay (see below).
 
 Each run tests one light colour temperature (3000, 4000 or 6500 K) and intensity (150, 200, 250 or 300 µmol m⁻² s⁻¹), in up to three replicates (R1 to R3). Controls are one PBS-only run and three blanks at 3000 K, 300 µmol. Each run is 60 minutes: 10 minutes dark, then light. All readings are from the ESP32-S3 BLE-9100 DO node. None are simulated.
 
@@ -75,6 +76,18 @@ Each run tests one light colour temperature (3000, 4000 or 6500 K) and intensity
 | 85 | 6500K-250µmol-R3 | 250 | 6500 | 60 | 1.08 | 0.02 |
 | 86 | 4000K-300µmol-R3 | 300 | 4000 | 60 | 1.92 | 0.54 |
 | 87 | 6500K-300µmol-R3 | 300 | 6500 | 60 | 1.02 | 0.26 |
+
+## Cytotoxicity assay (PrestoBlue)
+
+`cytotoxicity/PrestoBlue_96FL_2026-11-25.xlsx` is the 96-well fluorescence top read (544/590 nm) from a BMG Labtech Omega plate reader, run on 25 November 2026.
+
+| Sheet | Contents |
+|---|---|
+| Plate reader output | Blank-corrected fluorescence for each well, the average over replicates, and the % viability formulas |
+| Plate layout | Well map: an 8-step two-fold dilution series of the algae–chitosan solution (100% = 0.4% v/v) in triplicate, with untreated cells, 10% DMSO (positive control) and blanks |
+| Results summary | Viability per dilution (replicates, mean ± SD, adjusted p value, cytotoxic or not) |
+
+The sheets were renamed for this archive. The values are unchanged.
 
 ## Notes
 
